@@ -1,0 +1,13 @@
+<svg viewBox="0 0 120 100" xmlns="http://www.w3.org/2000/svg">
+  <rect width="120" height="100" rx="14" fill="#0A0A0B"/>
+  <!-- White L -->
+  <path fill="#FAF9F7" d="M58 18 H82 V24 H75 V76 H94 L100 66 H104 L102 84 H58 V78 H64 V24 H58 Z"/>
+  <!-- Red T -->
+  <path fill="#D8261C" d="M16 14 H66 L64 28 H59 C58 22 55 21 48 21 H46 V78 H54 V84 H28 V78 H36 V21 H34 C27 21 24 22 23 28 H18 Z"/>
+  <!-- Cutout gap behind wave -->
+  <path fill="#0A0A0B" d="M6 48 C28 36, 48 54, 72 56 C88 57, 102 48, 114 33 C102 54, 86 67, 66 66 C44 65, 26 48, 6 48 Z"/>
+  <!-- Red primary swoosh -->
+  <path fill="#D8261C" d="M6 49 C26 39, 46 53, 70 55 C88 56, 102 47, 113 33 C102 53, 86 64, 66 63 C44 62, 26 49, 6 49 Z"/>
+  <!-- White secondary swoosh -->
+  <path fill="#FAF9F7" d="M24 58 C44 66, 68 70, 86 62 C96 58, 104 51, 109 44 C101 56, 89 66, 70 69 C50 71, 34 65, 24 58 Z"/>
+</svg>

@@ -1,0 +1,82 @@
+{% extends 'base.html' %}
+
+{% block title %}Catalog | Texleath Industries{% endblock %}
+
+{% block content %}
+<section class="page-hero page-hero-small">
+  <div class="container narrow">
+    <div class="section-kicker"><span></span>Design Catalog</div>
+    <h1>Material and product catalog.</h1>
+    <p class="page-lede">
+      Browse textile, leather, and finished goods categories ready to be organized into your custom program.
+    </p>
+  </div>
+</section>
+
+<section class="plain-section">
+  <div class="container catalog-grid">
+    <article class="catalog-card">
+      <span class="catalog-icon">01</span>
+      <div>
+        <h3>Textile Systems</h3>
+        <p>Performance fabric options, woven goods, training layers, and apparel materials.</p>
+      </div>
+    </article>
+    <article class="catalog-card">
+      <span class="catalog-icon">02</span>
+      <div>
+        <h3>Leather Goods</h3>
+        <p>Leather program pieces, accessories, bags, and protective finished goods.</p>
+      </div>
+    </article>
+    <article class="catalog-card">
+      <span class="catalog-icon">03</span>
+      <div>
+        <h3>Finish Options</h3>
+        <p>Print, embedded logo, trim, hardware, packaging, and apparel finishing.</p>
+      </div>
+    </article>
+    <article class="catalog-card">
+      <span class="catalog-icon">04</span>
+      <div>
+        <h3>Accessories</h3>
+        <p>Team bags, warm-up systems, shin guards, hats, and retail merchandise.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="quote-section">
+  <div class="container quote-grid">
+    <div class="quote-copy">
+      <div class="section-kicker dark"><span></span>Catalog Review</div>
+      <h2>Need help selecting the right material system?</h2>
+      <p>
+        Our team will help combine fabrics, leather goods, and apparel categories into a clean product line.
+      </p>
+      <a class="btn btn-dark" href="/quote">Get a Free Quote</a>
+    </div>
+    <div class="quote-form-card">
+      <div class="form-head">
+        <span>Request a Catalog Program</span>
+      </div>
+      <form class="quote-form">
+        <div class="form-row">
+          <label for="catalog-product">Product Type</label>
+          <select id="catalog-product">
+            <option>Textiles</option>
+            <option>Leather Goods</option>
+            <option>Team Apparel</option>
+            <option>Accessories</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="catalog-email">Email</label>
+          <input type="email" id="catalog-email" placeholder="name@email.com" />
+        </div>
+        <button class="btn btn-submit" type="button">Send Request</button>
+      </form>
+    </div>
+  </div>
+</section>
+{% endblock %}

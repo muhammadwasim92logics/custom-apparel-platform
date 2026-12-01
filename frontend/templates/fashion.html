@@ -1,0 +1,64 @@
+{% extends 'base.html' %}
+
+{% block title %}Fashion Wear Categories | Texleath Industries{% endblock %}
+
+{% block content %}
+<section class="page-hero page-hero-small">
+  <div class="container narrow">
+    <div class="section-kicker"><span></span>Fashion Wear Categories</div>
+    <h1>Cut-and-sew fashion, leather &amp; streetwear lines.</h1>
+    <p class="page-lede">
+      From full-grain leather jackets and varsity outerwear to heavyweight hoodies, tees, bottoms, and headwear — built for brands and retail programs.
+    </p>
+  </div>
+</section>
+
+<section class="product-lines">
+  <div class="container">
+    <div class="category-grid">
+      {% for cat in categories %}
+      <article class="category-card">
+        <span class="category-image {% if loop.index % 3 == 1 %}image-leather{% elif loop.index % 3 == 2 %}image-textile{% else %}image-finished{% endif %}">
+          <span class="image-card-overlay"></span>
+        </span>
+        <span class="category-content">
+          <span class="category-label">0{{ loop.index }}</span>
+          <h3>{{ cat.title }}</h3>
+          <p>{{ cat.lede }}</p>
+          <span class="category-price"><a href="/fashion/{{ cat.slug }}">Explore {{ cat.title }} →</a></span>
+        </span>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="quote-section">
+  <div class="container quote-grid">
+    <div class="quote-copy">
+      <div class="section-kicker dark"><span></span>Private Label &amp; OEM</div>
+      <h2>Launch your fashion wear collection with one factory partner.</h2>
+      <p>
+        Send your tech packs, reference cuts, fabric GSM targets, or quantity goals. We return itemized pricing and sample timelines within one business day.
+      </p>
+      <a class="btn btn-dark" href="/quote">Request Fashion Quote</a>
+    </div>
+    <div class="quote-form-card">
+      <div class="form-head"><span>Free Fashion Program Quote</span></div>
+      <form class="quote-form" method="post" action="/quote">
+        <div class="form-row"><label for="quote_name">Name</label><input type="text" id="quote_name" name="quote_name" placeholder="Your name" required /></div>
+        <div class="form-row"><label for="quote_email">Email</label><input type="email" id="quote_email" name="quote_email" placeholder="name@email.com" required /></div>
+        <div class="form-row"><label for="quote_program">Category</label>
+          <select id="quote_program" name="quote_program">
+            {% for cat in categories %}
+            <option>{{ cat.title }}</option>
+            {% endfor %}
+          </select>
+        </div>
+        <div class="form-row"><label for="quote_quantity">Estimated Quantity</label><input type="number" id="quote_quantity" name="quote_quantity" placeholder="50" /></div>
+        <button class="btn btn-submit" type="submit">Send My Request</button>
+      </form>
+    </div>
+  </div>
+</section>
+{% endblock %}

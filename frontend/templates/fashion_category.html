@@ -1,0 +1,65 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ category.title }} — Fashion Wear | Texleath Industries{% endblock %}
+
+{% block content %}
+<section class="page-hero page-hero-small">
+  <div class="container narrow">
+    <div class="section-kicker"><span></span>{{ category.kicker }}</div>
+    <h1>{{ category.title }}</h1>
+    <p class="page-lede">{{ category.lede }}</p>
+  </div>
+</section>
+
+<section class="plain-section">
+  <div class="container sport-layout">
+    <div class="sport-copy">
+      <span class="section-kicker dark"><span></span>Overview</span>
+      <h2>Custom cut, finish, and branding for {{ category.title|lower }}.</h2>
+      <p>{{ category.summary }}</p>
+      <ul class="list-check">
+        {% for item in category.highlights %}
+        <li>{{ item }}</li>
+        {% endfor %}
+      </ul>
+      <a class="btn btn-dark" href="/quote">Request {{ category.title }} Quote</a>
+    </div>
+    <div class="sport-image">
+      <span class="sport-image-frame football-frame"></span>
+    </div>
+  </div>
+</section>
+
+<section class="custom-factors">
+  <div class="container">
+    <div class="section-heading centered">
+      <div class="section-kicker dark"><span></span>Sub-Category Breakdown</div>
+      <h2>Styles we manufacture</h2>
+    </div>
+    <div class="factor-grid factor-grid-2x2">
+      {% for card in category.cards %}
+      <article class="factor-card">
+        <span class="factor-number">{{ card.num }}</span>
+        <h3>{{ card.title }}</h3>
+        <p>{{ card.desc }}</p>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="service-strip service-strip-dark">
+  <div class="container service-strip-grid">
+    <div class="service-strip-copy">
+      <span class="section-kicker light"><span></span>Fashion Wear Categories</span>
+      <h2>Explore all fashion &amp; private-label lines.</h2>
+      <p>Mix leather outerwear, heavyweight fleece, knit tops, and accessories under one production schedule.</p>
+    </div>
+    <div class="service-strip-links">
+      {% for cat in all_categories %}
+      <a href="/fashion/{{ cat.slug }}">{{ cat.title }}</a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endblock %}

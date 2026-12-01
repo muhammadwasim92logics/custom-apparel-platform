@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+
+{% block title %}Baseball & Softball | Texleath Industries{% endblock %}
+
+{% block content %}
+<section class="page-hero page-hero-small">
+  <div class="container narrow">
+    <div class="section-kicker"><span></span>Sports Program</div>
+    <h1>Baseball & Softball Uniforms</h1>
+    <p class="page-lede">Custom game uniforms, practice apparel, and warm-up sets for the diamond.</p>
+  </div>
+</section>
+<section class="plain-section">
+  <div class="container sport-layout">
+    <div class="sport-copy">
+      <span class="section-kicker dark"><span></span>Baseball & Softball</span>
+      <h2>Custom team uniforms for the diamond.</h2>
+      <p>Choose button-front or pullover jerseys with matching pants, then customize colors, names, numbers, and your team logo.</p>
+      <ul class="list-check">
+        <li>Sublimated and classic jersey sets</li>
+        <li>Practice shirts and pants</li>
+        <li>Coordinated dugout warm-ups</li>
+      </ul>
+      <a class="btn btn-dark" href="/quote">Request Pricing</a>
+    </div>
+    <div class="sport-image"><span class="sport-image-frame baseball-frame"></span></div>
+  </div>
+</section>
+{% include 'product_listing.html' %}
+{% endblock %}

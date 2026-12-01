@@ -1,0 +1,56 @@
+{% extends 'base.html' %}
+
+{% block title %}Quote Request | Texleath Industries{% endblock %}
+
+{% block content %}
+<section class="page-hero page-hero-small">
+  <div class="container narrow">
+    <div class="section-kicker"><span></span>Free Quote</div>
+    <h1>Know your material program in one business day.</h1>
+    <p class="page-lede">
+      Send your needs and we will return an itemized quote, design proof direction, and material planning support.
+    </p>
+  </div>
+</section>
+
+<section class="quote-section">
+  <div class="container quote-grid">
+    <div class="quote-copy">
+      <div class="section-kicker dark"><span></span>What To Include</div>
+      <h2>Tell us the basics and we will build the rest.</h2>
+      <p>
+        Include your sport, quantity target, product list, finish preferences, and material or packaging direction.
+        We will help translate that into a practical production plan.
+      </p>
+      <div class="quote-benefits">
+        <div class="benefit"><span class="benefit-icon">✓</span><span>Free design proof</span></div>
+        <div class="benefit"><span class="benefit-icon">✓</span><span>Itemized quote</span></div>
+        <div class="benefit"><span class="benefit-icon">✓</span><span>No setup fees</span></div>
+      </div>
+    </div>
+
+    <div class="quote-form-card">
+      <div class="form-head">
+        <span>Request a Quote</span>
+        <span class="form-head-light">Free Design Proof</span>
+      </div>
+      <form class="quote-form" method="post" action="/quote">
+        <div class="form-row"><label for="quote_name">Name</label><input type="text" id="quote_name" name="quote_name" placeholder="Your name" required /></div>
+        <div class="form-row"><label for="quote_company">Company</label><input type="text" id="quote_company" name="quote_company" placeholder="Company name" /></div>
+        <div class="form-row"><label for="quote_email">Email</label><input type="email" id="quote_email" name="quote_email" placeholder="name@email.com" required /></div>
+        <div class="form-row"><label for="quote_program">Program Type</label>
+          <select id="quote_program" name="quote_program">
+            <option>Textile Program</option>
+            <option>Leather Goods</option>
+            <option>Finished Goods</option>
+            <option>Retail Collection</option>
+          </select>
+        </div>
+        <div class="form-row"><label for="quote_quantity">Estimated Quantity</label><input type="number" id="quote_quantity" name="quote_quantity" placeholder="100" /></div>
+        <div class="form-row"><label for="quote_message">Project Notes</label><textarea id="quote_message" name="quote_message" rows="5" placeholder="Tell us about your program"></textarea></div>
+        <button class="btn btn-submit" type="submit">Send My Request</button>
+      </form>
+    </div>
+  </div>
+</section>
+{% endblock %}

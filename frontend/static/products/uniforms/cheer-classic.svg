@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 740" role="img" aria-label="Original cheer uniform with front and back views">
+<defs>
+<linearGradient id="cloth" x1="0" y1="0" x2="1" y2=".08"><stop offset="0" stop-color="#352554"/><stop offset=".16" stop-color="#4A3475"/><stop offset=".34" stop-color="#67548B"/><stop offset=".5" stop-color="#4A3475"/><stop offset=".83" stop-color="#432F69"/><stop offset="1" stop-color="#2E2049"/></linearGradient>
+<pattern id="weave" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 8 L8 0 M-2 2 L2 -2 M6 10 L10 6" stroke="#FFFFFF" stroke-width=".45" opacity=".55"/></pattern>
+</defs>
+<rect width="640" height="740" fill="#FFFFFF"/><g transform="translate(-60 30) scale(.8 1.08)">
+<g transform="translate(140 20) scale(1.15)">
+<defs><clipPath id="topclip"><path d="M42 13 Q74 2 100 6 Q114 9 114 29 Q114 9 128 6 Q154 2 186 13 L211 46 Q216 54 209 62 L179 85 L179 261 Q114 278 49 261 L49 85 L19 62 Q12 54 17 46 Z"/></clipPath></defs>
+<path d="M42 13 Q74 2 100 6 Q114 9 114 29 Q114 9 128 6 Q154 2 186 13 L211 46 Q216 54 209 62 L179 85 L179 261 Q114 278 49 261 L49 85 L19 62 Q12 54 17 46 Z" fill="url(#cloth)" stroke="#D7DADF" stroke-width="1.2" stroke-linejoin="round"/><g clip-path="url(#topclip)"><path d="M16 84 Q114 104 212 84 L203 111 Q114 130 25 111 Z" fill="#E3B63E"/>
+<path d="M24 122 Q114 139 204 122 L200 133 Q114 151 28 133 Z" fill="#F5F0E5" opacity=".9"/>
+<path d="M42 67 L54 77 L65 69 M163 69 L175 77 L187 67" fill="none" stroke="#E3B63E" stroke-width="7"/><path d="M86 45 Q114 55 142 45 L142 250 Q114 263 86 250 Z" fill="#FFFFFF" opacity=".045"/><path d="M0 0 H230 V292 H0 Z" fill="url(#weave)" opacity=".18"/><path d="M72 55 Q91 69 87 117 Q82 159 92 214 Q83 241 74 252 Q66 200 68 142 Z" fill="#FFFFFF" opacity=".09"/><path d="M145 58 Q157 92 151 137 Q148 184 157 230 L151 252 Q137 207 141 157 Q146 104 135 73 Z" fill="#0D1D2A" opacity=".08"/></g><path d="M70 262 Q114 273 158 262 M71 72 L71 252 M157 72 L157 252" fill="none" stroke="#FFFFFF" stroke-width="1.4" stroke-dasharray="2 3" opacity=".65"/><path d="M91 13 Q114 35 137 13" fill="none" stroke="#F5F0E5" stroke-width="5" stroke-linecap="round"/><text x="114" y="132" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing=".7" textLength="76" lengthAdjust="spacingAndGlyphs">NORTHSTAR</text><text x="114" y="178" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="40" font-weight="800">18</text><path d="M73 62 H88 M140 62 H155" stroke="#F5F0E5" stroke-width="3"/>
+</g><g transform="translate(550 20) scale(1.15)">
+<defs><clipPath id="topclip"><path d="M42 13 Q74 2 100 6 Q114 9 114 29 Q114 9 128 6 Q154 2 186 13 L211 46 Q216 54 209 62 L179 85 L179 261 Q114 278 49 261 L49 85 L19 62 Q12 54 17 46 Z"/></clipPath></defs>
+<path d="M42 13 Q74 2 100 6 Q114 9 114 29 Q114 9 128 6 Q154 2 186 13 L211 46 Q216 54 209 62 L179 85 L179 261 Q114 278 49 261 L49 85 L19 62 Q12 54 17 46 Z" fill="url(#cloth)" stroke="#D7DADF" stroke-width="1.2" stroke-linejoin="round"/><g clip-path="url(#topclip)"><path d="M16 84 Q114 104 212 84 L203 111 Q114 130 25 111 Z" fill="#E3B63E"/>
+<path d="M24 122 Q114 139 204 122 L200 133 Q114 151 28 133 Z" fill="#F5F0E5" opacity=".9"/>
+<path d="M42 67 L54 77 L65 69 M163 69 L175 77 L187 67" fill="none" stroke="#E3B63E" stroke-width="7"/><path d="M86 45 Q114 55 142 45 L142 250 Q114 263 86 250 Z" fill="#FFFFFF" opacity=".045"/><path d="M0 0 H230 V292 H0 Z" fill="url(#weave)" opacity=".18"/><path d="M72 55 Q91 69 87 117 Q82 159 92 214 Q83 241 74 252 Q66 200 68 142 Z" fill="#FFFFFF" opacity=".09"/><path d="M145 58 Q157 92 151 137 Q148 184 157 230 L151 252 Q137 207 141 157 Q146 104 135 73 Z" fill="#0D1D2A" opacity=".08"/></g><path d="M70 262 Q114 273 158 262 M71 72 L71 252 M157 72 L157 252" fill="none" stroke="#FFFFFF" stroke-width="1.4" stroke-dasharray="2 3" opacity=".65"/><path d="M91 13 Q114 35 137 13" fill="none" stroke="#F5F0E5" stroke-width="5" stroke-linecap="round"/><text x="114" y="105" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing=".8">A. REED</text><text x="114" y="190" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="68" font-weight="800" letter-spacing="-2">18</text><path d="M73 62 H88 M140 62 H155" stroke="#F5F0E5" stroke-width="3"/>
+</g><g transform="translate(155 365) scale(1.15)">
+<defs><clipPath id="lowerclip"><path d="M35 9 Q100 11 165 9 L195 169 Q112 192 5 169 Z"/></clipPath></defs>
+<path d="M35 9 Q100 11 165 9 L195 169 Q112 192 5 169 Z" fill="url(#cloth)" stroke="#D7DADF" stroke-width="1.2" stroke-linejoin="round"/>
+<g clip-path="url(#lowerclip)"><path d="M0 0 H200 V196 H0 Z" fill="url(#weave)" opacity=".17"/><path d="M48 33 Q62 71 53 118 L48 198 M157 31 Q145 75 153 121 L159 198" fill="none" stroke="#FFFFFF" stroke-width="2.2" opacity=".2"/><path d="M35 13 L45 177 M68 13 L73 184 M101 13 L101 188 M134 13 L129 184 M165 13 L155 177" fill="none" stroke="#E3B63E" stroke-width="5" opacity=".8"/>
+<path d="M7 162 Q105 180 193 162" fill="none" stroke="#F5F0E5" stroke-width="5"/></g>
+<path d="M16 20 H184" stroke="#F5F0E5" stroke-width="5"/>
+<path d="M17 27 H183" stroke="#FFFFFF" stroke-width="1.4" opacity=".7"/>
+<text x="145" y="102" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="16" font-weight="800">18</text>
+</g><g transform="translate(565 365) scale(1.15)">
+<defs><clipPath id="lowerclip"><path d="M35 9 Q100 11 165 9 L195 169 Q112 192 5 169 Z"/></clipPath></defs>
+<path d="M35 9 Q100 11 165 9 L195 169 Q112 192 5 169 Z" fill="url(#cloth)" stroke="#D7DADF" stroke-width="1.2" stroke-linejoin="round"/>
+<g clip-path="url(#lowerclip)"><path d="M0 0 H200 V196 H0 Z" fill="url(#weave)" opacity=".17"/><path d="M48 33 Q62 71 53 118 L48 198 M157 31 Q145 75 153 121 L159 198" fill="none" stroke="#FFFFFF" stroke-width="2.2" opacity=".2"/><path d="M35 13 L45 177 M68 13 L73 184 M101 13 L101 188 M134 13 L129 184 M165 13 L155 177" fill="none" stroke="#E3B63E" stroke-width="5" opacity=".8"/>
+<path d="M7 162 Q105 180 193 162" fill="none" stroke="#F5F0E5" stroke-width="5"/></g>
+<path d="M16 20 H184" stroke="#F5F0E5" stroke-width="5"/>
+<path d="M17 27 H183" stroke="#FFFFFF" stroke-width="1.4" opacity=".7"/>
+<path d="M42 43 Q101 54 160 43" fill="none" stroke="#FFFFFF" stroke-width="1.4" stroke-dasharray="2 3" opacity=".65"/>
+</g>
+</g></svg>

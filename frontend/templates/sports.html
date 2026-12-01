@@ -1,0 +1,118 @@
+{% extends 'base.html' %}
+
+{% block title %}Sports | Texleath Industries{% endblock %}
+
+{% block content %}
+<section class="page-hero page-hero-small">
+  <div class="container narrow">
+    <div class="section-kicker"><span></span>Sports We Cover</div>
+    <h1>One program for every team.</h1>
+    <p class="page-lede">
+      From day-one uniforms to training layers, game-day gear, and fan wear,
+      your sport category can be planned, proofed, and produced under one brand.
+    </p>
+  </div>
+</section>
+
+<section class="product-lines">
+  <div class="container">
+    <div class="category-grid">
+      <article class="category-card">
+        <span class="category-image image-textile">
+          <span class="image-card-overlay"></span>
+        </span>
+        <span class="category-content">
+          <span class="category-label">01</span>
+          <h3>Football</h3>
+          <p>Game uniforms, shells, warmups, bags, and team apparel programs.</p>
+          <span class="category-price"><a href="/sports/football">Explore Football</a></span>
+        </span>
+      </article>
+
+      <article class="category-card">
+        <span class="category-image image-leather">
+          <span class="image-card-overlay"></span>
+        </span>
+        <span class="category-content">
+          <span class="category-label">02</span>
+          <h3>Basketball</h3>
+          <p>Travel, practice, apparel, and game-day team kits with consistent styling.</p>
+          <span class="category-price"><a href="/sports/basketball">Explore Basketball</a></span>
+        </span>
+      </article>
+
+      <article class="category-card">
+        <span class="category-image image-finished">
+          <span class="image-card-overlay"></span>
+        </span>
+        <span class="category-content">
+          <span class="category-label">03</span>
+          <h3>Baseball & Softball</h3>
+          <p>Custom jerseys, training apparel, squad gear, and fan wear.</p>
+          <span class="category-price"><a href="/sports/baseball-softball">Explore Baseball</a></span>
+        </span>
+      </article>
+
+      <article class="category-card">
+        <span class="category-image image-textile">
+          <span class="image-card-overlay"></span>
+        </span>
+        <span class="category-content">
+          <span class="category-label">04</span>
+          <h3>Soccer</h3>
+          <p>Team kits, practice kits, sideline layers, and custom gear.</p>
+          <span class="category-price"><a href="/sports/soccer">Explore Soccer</a></span>
+        </span>
+      </article>
+
+      <article class="category-card">
+        <span class="category-image image-leather">
+          <span class="image-card-overlay"></span>
+        </span>
+        <span class="category-content">
+          <span class="category-label">05</span>
+          <h3>Volleyball</h3>
+          <p>Custom apparel and competition garments for efficient sequencing.</p>
+          <span class="category-price"><a href="/sports/volleyball">Explore Volleyball</a></span>
+        </span>
+      </article>
+
+      <article class="category-card">
+        <span class="category-image image-finished">
+          <span class="image-card-overlay"></span>
+        </span>
+        <span class="category-content">
+          <span class="category-label">06</span>
+          <h3>Track & Field</h3>
+          <p>Uniforms, warmups, training layers, and event-day performance gear.</p>
+          <span class="category-price"><a href="/sports/track-field">Explore Track</a></span>
+        </span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="quote-section">
+  <div class="container quote-grid">
+    <div class="quote-copy">
+      <div class="section-kicker dark"><span></span>Ready for Your Season</div>
+      <h2>Tell us your schedule.</h2>
+      <p>
+        Send your sport, quantity, roster details, and timing. We’ll turn that into
+        a realistic quote and production plan.
+      </p>
+      <a class="btn btn-dark" href="/quote">Get My Free Quote</a>
+    </div>
+    <div class="quote-form-card">
+      <div class="form-head"><span>Free Quote Request</span></div>
+      <form class="quote-form" method="post" action="/quote">
+        <div class="form-row"><label for="quote_name">Name</label><input type="text" id="quote_name" name="quote_name" placeholder="Your name" required /></div>
+        <div class="form-row"><label for="quote_email">Email</label><input type="email" id="quote_email" name="quote_email" placeholder="name@email.com" required /></div>
+        <div class="form-row"><label for="quote_program">Sport</label><select id="quote_program" name="quote_program"><option>Football</option><option>Basketball</option><option>Baseball & Softball</option><option>Soccer</option><option>Volleyball</option><option>Track & Field</option></select></div>
+        <div class="form-row"><label for="quote_quantity">Quantity</label><input type="number" id="quote_quantity" name="quote_quantity" placeholder="100" /></div>
+        <button class="btn btn-submit" type="submit">Send My Request</button>
+      </form>
+    </div>
+  </div>
+</section>
+{% endblock %}

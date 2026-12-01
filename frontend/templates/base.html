@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="{% block meta_description %}Premium custom team sportswear for schools, clubs, and organizations across all 50 states — uniforms, training gear, bags, and fan wear.{% endblock %}" />
+  <meta name="theme-color" content="#0a0a0b" />
+  <title>{% block title %}Texleath Industries{% endblock %}</title>
+  <link rel="icon" href="{{ url_for('static', filename='favicon.svg') }}" type="image/svg+xml" />
+  <link rel="preload" as="font" type="font/woff2" href="{{ url_for('static', filename='fonts/barlow-condensed-900.woff2') }}" crossorigin />
+  <link rel="preload" as="font" type="font/woff2" href="{{ url_for('static', filename='fonts/barlow-400.woff2') }}" crossorigin />
+  <link rel="stylesheet" href="{{ url_for('static', filename='kynetic.css') }}" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='chatbot.css') }}" />
+  <style>
+    .kyn-nav .kyn-nav-list { gap: 1.25rem; }
+    .kyn-nav .kyn-nav-list a, .kyn-nav .kyn-nav-list button { white-space: nowrap; }
+    @media (min-width: 1024px) and (max-width: 1299px) {
+      .kyn-nav { padding-left: 1rem !important; padding-right: 1rem !important; }
+      .kyn-nav .kyn-nav-list { gap: 0.65rem !important; }
+      .kyn-nav .kyn-nav-list > li > a,
+      .kyn-nav .kyn-nav-list > li > button { font-size: 11.5px !important; letter-spacing: 1px !important; }
+      .kyn-nav .kyn-nav-list .btn-primary { padding: 10px 14px !important; font-size: 11px !important; min-height: 40px !important; }
+    }
+    .whatsapp-float {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 220;
+      width: 56px;
+      height: 56px;
+      border-radius: 9999px;
+      background: #25d366;
+      color: #ffffff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.32);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease, bottom 0.2s ease;
+    }
+    .whatsapp-float:hover {
+      background: #1ebe5d;
+      transform: translateY(-2px) scale(1.04);
+      box-shadow: 0 16px 34px rgba(0, 0, 0, 0.38);
+    }
+    @media (max-width: 1023px) {
+      .whatsapp-float { right: 16px; bottom: 16px; width: 52px; height: 52px; }
+      body.has-mobile-estimate-bar .whatsapp-float { bottom: 82px; }
+    }
+  </style>
+  {% block legacy_styles %}
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+  <style>
+    .kyn-nav {
+      background-color: rgba(10, 10, 11, 0.94) !important;
+      color: #ffffff !important;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+    }
+    .kyn-nav .btn-primary, .kyn-drawer .btn-primary {
+      border: none;
+      background: transparent;
+      color: #fff;
+      font-family: var(--font-display);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      width: auto;
+      min-width: auto;
+      min-height: 48px;
+      padding: 12px 24px;
+      font-size: 12px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      isolation: isolate;
+    }
+    .kyn-nav .btn-primary::before, .kyn-drawer .btn-primary::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background: var(--color-kyn);
+      transform: skew(-8deg);
+    }
+    .kyn-legacy-main { padding-top: 68px; background: #f6f5f2; }
+  </style>
+  {% endblock %}
+  {% block head_extra %}{% endblock %}
+</head>
+<body>
+  <div id="root">
+    <div class="flex min-h-dvh flex-col">
+      <div aria-hidden="true" class="fixed inset-x-0 top-0 z-[250] h-[2.5px]">
+        <div id="scroll-progress" class="h-full origin-left bg-gradient-to-r from-kyn to-kyn-hot" style="transform:scaleX(0)"></div>
+      </div>
+
+      <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[300] focus:bg-kyn focus:px-4 focus:py-2 focus:text-white">Skip to main content</a>
+
+      <nav id="site-nav" class="kyn-nav fixed inset-x-0 top-0 z-[200] flex h-[68px] items-center justify-between px-6 transition-all duration-300 ease-out lg:px-10 border-b border-line bg-ink/90 backdrop-blur-xl translate-y-0">
+        <a aria-label="Texleath Industries — home" href="/">
+          <span class="flex cursor-pointer items-center gap-[7px]">
+            <svg class="shrink-0 overflow-visible" width="44" height="36" viewBox="0 0 120 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path fill="#FAF9F7" d="M58 18 H82 V24 H75 V76 H94 L100 66 H104 L102 84 H58 V78 H64 V24 H58 Z"></path>
+              <path fill="#D8261C" d="M16 14 H66 L64 28 H59 C58 22 55 21 48 21 H46 V78 H54 V84 H28 V78 H36 V21 H34 C27 21 24 22 23 28 H18 Z"></path>
+              <path fill="#0A0A0B" d="M6 48 C28 36, 48 54, 72 56 C88 57, 102 48, 114 33 C102 54, 86 67, 66 66 C44 65, 26 48, 6 48 Z"></path>
+              <path fill="#D8261C" d="M6 49 C26 39, 46 53, 70 55 C88 56, 102 47, 113 33 C102 53, 86 64, 66 63 C44 62, 26 49, 6 49 Z"></path>
+              <path fill="#FAF9F7" d="M24 58 C44 66, 68 70, 86 62 C96 58, 104 51, 109 44 C101 56, 89 66, 70 69 C50 71, 34 65, 24 58 Z"></path>
+            </svg>
+            <span class="flex flex-col leading-none" style="font-family:var(--font-display)">
+              <span class="text-[19px] font-black uppercase tracking-[2px] text-[#faf9f7]">Texleath<span class="text-kyn">.</span></span>
+              <span class="text-[11px] font-semibold uppercase tracking-[3px] text-[#faf9f7]/65">Industries</span>
+            </span>
+          </span>
+        </a>
+
+        <ul class="kyn-nav-list hidden items-center gap-5 lg:flex">
+          <li><a class="font-display text-[13px] font-bold uppercase tracking-[2px] transition-colors duration-200 cursor-pointer text-bone hover:text-bone" href="/about">About</a></li>
+          <li><a class="font-display text-[13px] font-bold uppercase tracking-[2px] transition-colors duration-200 cursor-pointer text-bone hover:text-bone" href="/how">How It Works</a></li>
+          <li class="relative" data-dropdown>
+            <button data-dropdown-btn type="button" class="font-display text-[13px] font-bold uppercase tracking-[2px] transition-colors duration-200 cursor-pointer flex items-center gap-1.5 text-bone hover:text-bone" aria-haspopup="true" aria-expanded="false">
+              Sports Wear
+              <svg data-dropdown-chevron viewBox="0 0 44 44" width="12" height="12" fill="none" stroke="currentColor" stroke-width="4" class="transition-transform duration-200" aria-hidden="true">
+                <path d="M11 17l11 11 11-11" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+            </button>
+            <div data-dropdown-menu role="menu" hidden class="absolute left-1/2 top-full z-50 mt-3 w-60 -translate-x-1/2 border border-line bg-coal/95 py-2 shadow-2xl shadow-black/60 backdrop-blur-xl">
+              <a class="block px-5 py-2.5 font-display text-[13px] font-bold uppercase tracking-[1.5px] text-bone transition-colors duration-150 hover:bg-white/5 hover:text-bone" href="/sports/football">Football</a>
+              <a class="block px-5 py-2.5 font-display text-[13px] font-bold uppercase tracking-[1.5px] text-bone transition-colors duration-150 hover:bg-white/5 hover:text-bone" href="/sports/basketball">Basketball</a>
+              <a class="block px-5 py-2.5 font-display text-[13px] font-bold uppercase tracking-[1.5px] text-bone transition-colors duration-150 hover:bg-white/5 hover:text-bone" href="/sports/baseball">Baseball &amp; Softball</a>
+              <a class="block px-5 py-2.5 font-display text-[13px] font-bold uppercase tracking-[1.5px] text-bone transition-colors duration-150 hover:bg-white/5 hover:text-bone" href="/sports/soccer">Soccer</a>
+              <div class="mx-4 my-2 h-px bg-line"></div>
+              <a class="block px-5 py-2.5 font-display text-[13px] font-bold uppercase tracking-[1.5px] text-bone transition-colors duration-150 hover:bg-white/5 hover:text-bone" href="/sports/volleyball">Volleyball</a>
+              <a class="block px-5 py-2.5 font-display text-[13px] font-bold uppercase tracking-[1.5px] text-bone transition-colors duration-150 hover:bg-white/5 hover:text-bone" href="/sports/wrestling">Wrestling</a>
+              <a class="block px-5 py-2.5 font-display text-[13px] font-bold uppercase tracking-[1.5px] text-bone transition-colors duration-150 hover:bg-white/5 hover:text-bone" href="/sports/track">Track &amp; Field</a>
+              <a class="block px-5 py-2.5 font-display text-[13px] font-bold uppercase tracking-[1.5px] text-bone transition-colors duration-150 hover:bg-white/5 hover:text-bone" href="/sports/lacrosse">Lacrosse</a>
+              <a class="block px-5 py-2.5 font-display text-[13px] font-bold uppercase tracking-[1.5px] text-bone transition-colors duration-150 hover:bg-white/5 hover:text-bone" href="/sports/flag-football">Flag Football</a>
+              <div class="mx-4 my-2 h-px bg-line"></div>
+              <a class="block px-5 py-2.5 font-display text-[13px] font-bold uppercase tracking-[1.5px] text-bone/85 transition-colors duration-150 hover:text-kyn-hot" href="/sports">All Sports Wear →</a>
+            </div>
+          </li>
+          <li class="relative" data-dropdown>
+            <button data-dropdown-btn type="button" class="font-display text-[13px] font-bold uppercase tracking-[2px] transition-colors duration-200 cursor-pointer flex items-center gap-1.5 text-bone hover:text-bone" aria-haspopup="true" aria-expanded="false">
+              Fashion Wear Categories
+              <svg data-dropdown-chevron viewBox="0 0 44 44" width="12" height="12" fill="none" stroke="currentColor" stroke-width="4" class="transition-transform duration-200" aria-hidden="true">
+                <path d="M11 17l11 11 11-11" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+            </button>
+            <div data-dropdown-menu role="menu" hidden class="absolute left-1/2 top-full z-50 mt-3 w-60 -translate-x-1/2 border border-line bg-coal/95 py-2 shadow-2xl shadow-black/60 backdrop-blur-xl">
+              <a class="block px-5 py-2.5 font-display text-[13px] font-bold uppercase tracking-[1.5px] text-bone transition-colors duration-150 hover:bg-white/5 hover:text-bone" href="/fashion/leather-jackets">Leather Jackets &amp; Goods</a>
+              <a class="block px-5 py-2.5 font-display text-[13px] font-bold uppercase tracking-[1.5px] text-bone transition-colors duration-150 hover:bg-white/5 hover:text-bone" href="/fashion/hoodies-sweatshirts">Hoodies &amp; Sweatshirts</a>
+              <a class="block px-5 py-2.5 font-display text-[13px] font-bold uppercase tracking-[1.5px] text-bone transition-colors duration-150 hover:bg-white/5 hover:text-bone" href="/fashion/t-shirts-polos">T-Shirts &amp; Polos</a>
+              <a class="block px-5 py-2.5 font-display text-[13px] font-bold uppercase tracking-[1.5px] text-bone transition-colors duration-150 hover:bg-white/5 hover:text-bone" href="/fashion/outerwear-varsity">Outerwear &amp; Varsity</a>
+              <div class="mx-4 my-2 h-px bg-line"></div>
+              <a class="block px-5 py-2.5 font-display text-[13px] font-bold uppercase tracking-[1.5px] text-bone transition-colors duration-150 hover:bg-white/5 hover:text-bone" href="/fashion/bottoms-joggers">Active &amp; Street Bottoms</a>
+              <a class="block px-5 py-2.5 font-display text-[13px] font-bold uppercase tracking-[1.5px] text-bone transition-colors duration-150 hover:bg-white/5 hover:text-bone" href="/fashion/headwear-accessories">Headwear &amp; Accessories</a>
+              <div class="mx-4 my-2 h-px bg-line"></div>
+              <a class="block px-5 py-2.5 font-display text-[13px] font-bold uppercase tracking-[1.5px] text-bone/85 transition-colors duration-150 hover:text-kyn-hot" href="/fashion">All Fashion Wear →</a>
+            </div>
+          </li>
+          <li><a class="font-display text-[13px] font-bold uppercase tracking-[2px] transition-colors duration-200 cursor-pointer text-bone hover:text-bone" href="/collections">Collections</a></li>
+          <li><a class="font-display text-[13px] font-bold uppercase tracking-[2px] transition-colors duration-200 cursor-pointer text-bone hover:text-bone" href="/catalog">Catalog</a></li>
+          <li><a {% if request.path == '/pricing' %}aria-current="page" {% endif %}class="font-display text-[13px] font-bold uppercase tracking-[2px] transition-colors duration-200 cursor-pointer text-bone{% if request.path != '/pricing' %} hover:text-bone{% endif %}" href="/pricing">Pricing</a></li>
+          <li><a class="font-display text-[13px] font-bold uppercase tracking-[2px] transition-colors duration-200 cursor-pointer text-bone hover:text-bone" href="/team-stores">Team Stores</a></li>
+          <li><a class="font-display text-[13px] font-bold uppercase tracking-[2px] transition-colors duration-200 cursor-pointer text-bone hover:text-bone" href="/faq">FAQ</a></li>
+          <li><a class="font-display text-[13px] font-bold uppercase tracking-[2px] transition-colors duration-200 cursor-pointer text-bone hover:text-bone" href="/contact">Contact</a></li>
+          <li><a class="btn btn-primary !px-6 !py-3 !text-[12px]" href="/quote">Get a Quote</a></li>
+        </ul>
+
+        <button id="mobile-menu-toggle" type="button" class="flex h-11 w-11 flex-col items-center justify-center gap-[5px] lg:hidden" aria-label="Open navigation menu" aria-expanded="false">
+          <span class="h-[2px] w-6 bg-bone transition-transform duration-300"></span>
+          <span class="h-[2px] w-6 bg-bone transition-opacity duration-300"></span>
+          <span class="h-[2px] w-6 bg-bone transition-transform duration-300"></span>
+        </button>
+      </nav>
+
+      <div id="mobile-drawer" class="kyn-drawer fixed inset-0 z-[190] flex flex-col gap-1 overflow-y-auto bg-ink/98 px-8 pb-10 pt-24 backdrop-blur-lg transition-all duration-300 lg:hidden invisible opacity-0" style="justify-content:flex-start">
+        <div><a class="block py-2.5 font-display text-[30px] font-black uppercase tracking-wide text-bone" href="/about">About</a></div>
+        <div><a class="block py-2.5 font-display text-[30px] font-black uppercase tracking-wide text-bone" href="/how">How It Works</a></div>
+        <div>
+          <a class="block py-2.5 font-display text-[30px] font-black uppercase tracking-wide text-bone" href="/sports">Sports Wear</a>
+          <div class="flex flex-wrap gap-2 pb-3">
+            <a class="border border-line px-3.5 py-2 font-display text-[12px] font-bold uppercase tracking-[1.5px] text-bone transition-colors hover:border-kyn hover:text-bone" href="/sports/football">Football</a>
+            <a class="border border-line px-3.5 py-2 font-display text-[12px] font-bold uppercase tracking-[1.5px] text-bone transition-colors hover:border-kyn hover:text-bone" href="/sports/basketball">Basketball</a>
+            <a class="border border-line px-3.5 py-2 font-display text-[12px] font-bold uppercase tracking-[1.5px] text-bone transition-colors hover:border-kyn hover:text-bone" href="/sports/baseball">Baseball &amp; Softball</a>
+            <a class="border border-line px-3.5 py-2 font-display text-[12px] font-bold uppercase tracking-[1.5px] text-bone transition-colors hover:border-kyn hover:text-bone" href="/sports/soccer">Soccer</a>
+            <a class="border border-line px-3.5 py-2 font-display text-[12px] font-bold uppercase tracking-[1.5px] text-bone transition-colors hover:border-kyn hover:text-bone" href="/sports/volleyball">Volleyball</a>
+            <a class="border border-line px-3.5 py-2 font-display text-[12px] font-bold uppercase tracking-[1.5px] text-bone transition-colors hover:border-kyn hover:text-bone" href="/sports/wrestling">Wrestling</a>
+            <a class="border border-line px-3.5 py-2 font-display text-[12px] font-bold uppercase tracking-[1.5px] text-bone transition-colors hover:border-kyn hover:text-bone" href="/sports/track">Track &amp; Field</a>
+            <a class="border border-line px-3.5 py-2 font-display text-[12px] font-bold uppercase tracking-[1.5px] text-bone transition-colors hover:border-kyn hover:text-bone" href="/sports/lacrosse">Lacrosse</a>
+            <a class="border border-line px-3.5 py-2 font-display text-[12px] font-bold uppercase tracking-[1.5px] text-bone transition-colors hover:border-kyn hover:text-bone" href="/sports/flag-football">Flag Football</a>
+          </div>
+        </div>
+        <div>
+          <a class="block py-2.5 font-display text-[30px] font-black uppercase tracking-wide text-bone" href="/fashion">Fashion Wear Categories</a>
+          <div class="flex flex-wrap gap-2 pb-3">
+            <a class="border border-line px-3.5 py-2 font-display text-[12px] font-bold uppercase tracking-[1.5px] text-bone transition-colors hover:border-kyn hover:text-bone" href="/fashion/leather-jackets">Leather Jackets &amp; Goods</a>
+            <a class="border border-line px-3.5 py-2 font-display text-[12px] font-bold uppercase tracking-[1.5px] text-bone transition-colors hover:border-kyn hover:text-bone" href="/fashion/hoodies-sweatshirts">Hoodies &amp; Sweatshirts</a>
+            <a class="border border-line px-3.5 py-2 font-display text-[12px] font-bold uppercase tracking-[1.5px] text-bone transition-colors hover:border-kyn hover:text-bone" href="/fashion/t-shirts-polos">T-Shirts &amp; Polos</a>
+            <a class="border border-line px-3.5 py-2 font-display text-[12px] font-bold uppercase tracking-[1.5px] text-bone transition-colors hover:border-kyn hover:text-bone" href="/fashion/outerwear-varsity">Outerwear &amp; Varsity</a>
+            <a class="border border-line px-3.5 py-2 font-display text-[12px] font-bold uppercase tracking-[1.5px] text-bone transition-colors hover:border-kyn hover:text-bone" href="/fashion/bottoms-joggers">Active &amp; Street Bottoms</a>
+            <a class="border border-line px-3.5 py-2 font-display text-[12px] font-bold uppercase tracking-[1.5px] text-bone transition-colors hover:border-kyn hover:text-bone" href="/fashion/headwear-accessories">Headwear &amp; Accessories</a>
+          </div>
+        </div>
+        <div><a class="block py-2.5 font-display text-[30px] font-black uppercase tracking-wide text-bone" href="/collections">Collections</a></div>
+        <div><a class="block py-2.5 font-display text-[30px] font-black uppercase tracking-wide text-bone" href="/catalog">Catalog</a></div>
+        <div><a class="block py-2.5 font-display text-[30px] font-black uppercase tracking-wide text-bone" href="/pricing">Pricing</a></div>
+        <div><a class="block py-2.5 font-display text-[30px] font-black uppercase tracking-wide text-bone" href="/team-stores">Team Stores</a></div>
+        <div><a class="block py-2.5 font-display text-[30px] font-black uppercase tracking-wide text-bone" href="/faq">FAQ</a></div>
+        <div><a class="block py-2.5 font-display text-[30px] font-black uppercase tracking-wide text-bone" href="/contact">Contact</a></div>
+        <a class="btn btn-primary mt-5 self-start" href="/quote">Get a Quote →</a>
+      </div>
+
+      <main id="main-content" class="page-enter flex-1{% block main_class %} kyn-legacy-main{% endblock %}">
+        {% with messages = get_flashed_messages(with_categories=true) %}
+          {% if messages %}
+            <div class="flash-wrap">
+              {% for category, message in messages %}
+                <div class="flash-message flash-{{ category }}">{{ message }}</div>
+              {% endfor %}
+            </div>
+          {% endif %}
+        {% endwith %}
+        {% block content %}{% endblock %}
+      </main>
+
+      <footer class="border-t border-line bg-coal">
+        <div class="mx-auto max-w-[1200px] px-6 py-16 lg:px-10">
+          <div class="grid gap-12 md:grid-cols-2 lg:grid-cols-[1.6fr_1fr_1fr_1.2fr]">
+            <div>
+              <div class="flex items-center gap-[7px]">
+                <svg class="shrink-0 overflow-visible" width="44" height="36" viewBox="0 0 120 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path fill="#FAF9F7" d="M58 18 H82 V24 H75 V76 H94 L100 66 H104 L102 84 H58 V78 H64 V24 H58 Z"></path>
+                  <path fill="#D8261C" d="M16 14 H66 L64 28 H59 C58 22 55 21 48 21 H46 V78 H54 V84 H28 V78 H36 V21 H34 C27 21 24 22 23 28 H18 Z"></path>
+                  <path fill="#101013" d="M6 48 C28 36, 48 54, 72 56 C88 57, 102 48, 114 33 C102 54, 86 67, 66 66 C44 65, 26 48, 6 48 Z"></path>
+                  <path fill="#D8261C" d="M6 49 C26 39, 46 53, 70 55 C88 56, 102 47, 113 33 C102 53, 86 64, 66 63 C44 62, 26 49, 6 49 Z"></path>
+                  <path fill="#FAF9F7" d="M24 58 C44 66, 68 70, 86 62 C96 58, 104 51, 109 44 C101 56, 89 66, 70 69 C50 71, 34 65, 24 58 Z"></path>
+                </svg>
+                <span class="flex flex-col leading-none" style="font-family:var(--font-display)">
+                  <span class="text-[19px] font-black uppercase tracking-[2px] text-[#faf9f7]">Texleath<span class="text-kyn">.</span></span>
+                  <span class="text-[11px] font-semibold uppercase tracking-[3px] text-[#faf9f7]/65">Industries</span>
+                </span>
+              </div>
+              <div class="mt-4 font-display text-[13px] font-bold uppercase tracking-[2px] text-kyn-hot">Outfit Your Team. Own the Season.</div>
+              <p class="mt-3 max-w-sm text-[14px] leading-relaxed text-bone">Premium custom sportswear for schools, clubs, and organizations across all 50 states — uniforms, training gear, bags, and fan wear under one brand.</p>
+              <a class="mt-5 inline-block font-display text-[13px] font-bold uppercase tracking-[2px] text-kyn-hot transition-colors hover:text-bone" href="/quote">Get a Free Quote →</a>
+            </div>
+
+            <div class="space-y-3">
+              <h3 class="mb-4 font-display text-[13px] font-black uppercase tracking-[3px] text-bone">Explore</h3>
+              <a class="block text-[14px] text-bone transition-colors duration-200 hover:text-bone" href="/sports">Sports Wear</a>
+              <a class="block text-[14px] text-bone transition-colors duration-200 hover:text-bone" href="/fashion">Fashion Wear Categories</a>
+              <a class="block text-[14px] text-bone transition-colors duration-200 hover:text-bone" href="/collections">Collections</a>
+              <a class="block text-[14px] text-bone transition-colors duration-200 hover:text-bone" href="/catalog">Design Catalog</a>
+              <a class="block text-[14px] text-bone transition-colors duration-200 hover:text-bone" href="/team-stores">Team Stores</a>
+              <a class="block text-[14px] text-bone transition-colors duration-200 hover:text-bone" href="/how">How It Works</a>
+            </div>
+
+            <div class="space-y-3">
+              <h3 class="mb-4 font-display text-[13px] font-black uppercase tracking-[3px] text-bone">Company</h3>
+              <a class="block text-[14px] text-bone transition-colors duration-200 hover:text-bone" href="/about">About Us</a>
+              <a class="block text-[14px] text-bone transition-colors duration-200 hover:text-bone" href="/pricing">Pricing</a>
+              <a class="block text-[14px] text-bone transition-colors duration-200 hover:text-bone" href="/sizing">Sizing Guide</a>
+              <a class="block text-[14px] text-bone transition-colors duration-200 hover:text-bone" href="/faq">FAQ</a>
+              <a class="block text-[14px] text-bone transition-colors duration-200 hover:text-bone" href="/contact">Contact</a>
+              <a class="block text-[14px] text-bone transition-colors duration-200 hover:text-bone" href="/quote">Request a Quote</a>
+            </div>
+
+            <div class="space-y-3">
+              <h3 class="mb-4 font-display text-[13px] font-black uppercase tracking-[3px] text-bone">Get In Touch</h3>
+              <a class="block text-[14px] text-bone transition-colors duration-200 hover:text-bone" href="mailto:Texleathindustries@gmail.com">Texleathindustries@gmail.com</a>
+              <a class="block text-[14px] text-bone transition-colors duration-200 hover:text-bone" href="https://wa.me/12123471596" target="_blank" rel="noopener noreferrer">WhatsApp: +1 (212) 347-1596</a>
+              <a class="block text-[14px] text-bone transition-colors duration-200 hover:text-bone" href="https://wa.me/923168833162" target="_blank" rel="noopener noreferrer">WhatsApp: +92 316 8833162</a>
+              <p class="text-[13.5px] leading-relaxed text-bone/85">Defence Road, Nora Bad Muhala, Opposite Baloch Karyana Store, Texleath Industries</p>
+              <a class="block text-[14px] text-bone transition-colors duration-200 hover:text-bone" href="/contact">Mon–Fri · 1-day reply</a>
+              <div class="flex flex-wrap gap-2 pt-2">
+                <a href="https://www.instagram.com/texleathindustries_?avpt=MW1oNWU2b3I4NzU0aw%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" class="border border-line px-3 py-1.5 font-display text-[11px] font-bold uppercase tracking-[1.5px] text-bone transition-colors duration-200 hover:border-kyn hover:text-bone">Instagram</a>
+                <a href="https://vt.tiktok.com/ZSsUh9qrV/" target="_blank" rel="noopener noreferrer" class="border border-line px-3 py-1.5 font-display text-[11px] font-bold uppercase tracking-[1.5px] text-bone transition-colors duration-200 hover:border-kyn hover:text-bone">TikTok</a>
+                <a href="https://www.linkedin.com/company/texleathindustries" target="_blank" rel="noopener noreferrer" class="border border-line px-3 py-1.5 font-display text-[11px] font-bold uppercase tracking-[1.5px] text-bone transition-colors duration-200 hover:border-kyn hover:text-bone">LinkedIn</a>
+                <a href="https://twitter.com/Texleathindustries" target="_blank" rel="noopener noreferrer" class="border border-line px-3 py-1.5 font-display text-[11px] font-bold uppercase tracking-[1.5px] text-bone transition-colors duration-200 hover:border-kyn hover:text-bone">Twitter</a>
+                <a href="https://www.youtube.com/@Texleathindustries" target="_blank" rel="noopener noreferrer" class="border border-line px-3 py-1.5 font-display text-[11px] font-bold uppercase tracking-[1.5px] text-bone transition-colors duration-200 hover:border-kyn hover:text-bone">YouTube</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-14 flex flex-wrap items-center justify-between gap-4 border-t border-line pt-7 text-[12px] text-bone/55">
+            <span>© 2026 Texleath Industries. All Rights Reserved.</span>
+            <span class="flex gap-5">
+              <a class="transition-colors hover:text-bone" href="/terms">Terms &amp; Conditions</a>
+              <a class="transition-colors hover:text-bone" href="/privacy">Privacy Policy</a>
+            </span>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <a
+    class="whatsapp-float"
+    href="https://wa.me/12123471596"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat on WhatsApp (+1 212 347 1596)"
+    title="Chat on WhatsApp: +1 (212) 347-1596"
+  >
+    <svg viewBox="0 0 32 32" width="28" height="28" fill="currentColor" aria-hidden="true">
+      <path d="M16 3C8.82 3 3 8.82 3 16c0 2.31.61 4.56 1.77 6.55L3 29l6.64-1.74A12.94 12.94 0 0 0 16 29c7.18 0 13-5.82 13-13S23.18 3 16 3zm0 23.62c-2.01 0-3.98-.54-5.7-1.56l-.41-.24-3.94 1.03 1.05-3.84-.27-.42A10.58 10.58 0 0 1 5.38 16C5.38 10.14 10.14 5.38 16 5.38S26.62 10.14 26.62 16 21.86 26.62 16 26.62zm5.82-7.93c-.32-.16-1.89-.93-2.18-1.04-.29-.1-.5-.16-.72.16-.21.32-.82 1.04-1.01 1.25-.18.21-.37.24-.69.08-.32-.16-1.35-.5-2.57-1.58-.95-.85-1.59-1.9-1.78-2.22-.18-.32-.02-.49.14-.65.14-.14.32-.37.48-.56.16-.19.21-.32.32-.53.1-.21.05-.4-.03-.56-.08-.16-.72-1.73-.98-2.37-.26-.62-.52-.54-.72-.55h-.61c-.21 0-.56.08-.85.4-.29.32-1.12 1.09-1.12 2.66 0 1.57 1.14 3.09 1.3 3.3.16.21 2.25 3.44 5.45 4.82.76.33 1.35.53 1.81.67.76.24 1.45.21 2 .13.61-.09 1.89-.77 2.15-1.52.27-.74.27-1.38.19-1.51-.08-.13-.29-.21-.61-.37z"/>
+    </svg>
+  </a>
+
+  <section class="chatbot" data-chatbot aria-label="TexLeath Industries assistant">
+    <div id="chatbot-panel" class="chatbot-panel" data-chatbot-panel hidden>
+      <header class="chatbot-header">
+        <div>
+          <strong>TexLeath Assistant</strong>
+          <span>Ask about products, pricing, or this website</span>
+        </div>
+        <button class="chatbot-close" type="button" data-chatbot-close aria-label="Close chat">×</button>
+      </header>
+      <div class="chatbot-messages" data-chatbot-messages role="log" aria-live="polite">
+        <div class="chatbot-message chatbot-message-assistant">
+          Hi! I can help you explore TexLeath products, find prices, or start an order inquiry. What can I help with?
+        </div>
+        <div class="chatbot-suggestions" data-chatbot-suggestions>
+          <button type="button">Products</button>
+          <button type="button">Pricing</button>
+          <button type="button">Custom order</button>
+          <button type="button">Find a page</button>
+        </div>
+      </div>
+      <form class="chatbot-form" data-chatbot-form>
+        <label class="sr-only" for="chatbot-input">Your question</label>
+        <input id="chatbot-input" name="message" type="text" maxlength="500" placeholder="Type your question..." autocomplete="off" required />
+        <button type="submit" aria-label="Send message">Send</button>
+      </form>
+      <p class="chatbot-note">For exact quotes and order details, contact TexLeath directly.</p>
+    </div>
+    <button class="chatbot-launcher" type="button" data-chatbot-open aria-expanded="false" aria-controls="chatbot-panel">
+      <svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M7 9h10M7 13h6m-8 7 1.8-4.1A8 8 0 1 1 9 19.8L5 20Z"></path>
+      </svg>
+      <span>Ask us</span>
+    </button>
+  </section>
+
+  <script src="{{ url_for('static', filename='main.js') }}"></script>
+  <script src="{{ url_for('static', filename='chatbot.js') }}"></script>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

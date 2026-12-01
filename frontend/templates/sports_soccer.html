@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+
+{% block title %}Soccer | Texleath Industries{% endblock %}
+
+{% block content %}
+<section class="page-hero page-hero-small">
+  <div class="container narrow">
+    <div class="section-kicker"><span></span>Sports Program</div>
+    <h1>Soccer Uniforms</h1>
+    <p class="page-lede">Match kits, goalkeeper uniforms, and training apparel designed for the field.</p>
+  </div>
+</section>
+<section class="plain-section">
+  <div class="container sport-layout">
+    <div class="sport-copy">
+      <span class="section-kicker dark"><span></span>Soccer</span>
+      <h2>Custom soccer kits for your whole squad.</h2>
+      <p>Choose sublimated or simple match styles, then add your colors, team name, player numbers, and crest.</p>
+      <ul class="list-check">
+        <li>Match jerseys, shorts, and socks</li>
+        <li>Goalkeeper and training sets</li>
+        <li>Custom names, numbers, and crest placement</li>
+      </ul>
+      <a class="btn btn-dark" href="/quote">Request Pricing</a>
+    </div>
+    <div class="sport-image"><span class="sport-image-frame soccer-frame"></span></div>
+  </div>
+</section>
+{% include 'product_listing.html' %}
+{% endblock %}

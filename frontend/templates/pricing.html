@@ -1,0 +1,327 @@
+{% extends 'base.html' %}
+
+{% block title %}Custom Team Uniform Pricing — Starting at $30 | Texleath Industries{% endblock %}
+{% block meta_description %}Real starting prices for custom team uniforms: football from $60, basketball from $50, wrestling singlets from $50. Names, numbers, and logo included. Get an exact quote in one business day.{% endblock %}
+{% block legacy_styles %}{% endblock %}
+{% block main_class %}{% endblock %}
+
+{% block content %}
+<div class="theme-light">
+  <section class="relative overflow-hidden border-b border-line pb-16 pt-40">
+    <div aria-hidden="true" class="absolute inset-0" style="background-image:linear-gradient(rgba(255,255,255,.025) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.025) 1px, transparent 1px);background-size:56px 56px;mask-image:radial-gradient(ellipse 90% 80% at 50% 0%, black 30%, transparent 75%)"></div>
+    <div class="mx-auto max-w-[1200px] px-6 lg:px-10 relative">
+      <span class="tag-label mb-4 block fade-up">Pricing</span>
+      <h1 class="display text-[clamp(38px,6vw,72px)] fade-up">
+        <span class="mask-line"><span style="transition-delay:0s;animation-delay:0s">Real Prices.<br><em class="not-italic text-kyn">No Runaround.</em></span></span>
+      </h1>
+      <p class="fade-up mt-4 max-w-[520px] text-[16px] leading-[1.75] text-bone" style="animation-delay:.15s">
+        Starting prices you can bring to the group text, booster meeting, or athletic office — with names, numbers, logo, and design proof included.
+      </p>
+
+      <div class="fade-up mt-8 grid max-w-[860px] grid-cols-2 gap-px border border-line bg-line sm:grid-cols-4" style="animation-delay:.18s">
+        <div class="bg-coal p-4 sm:p-5">
+          <div class="display text-[29px] text-kyn-hot">10</div>
+          <div class="font-display text-[11px] font-bold uppercase tracking-[2px] text-bone">Piece Minimum</div>
+          <p class="mt-1.5 hidden text-[12.5px] leading-relaxed text-bone/75 sm:block">Mix products and sizes to get there.</p>
+        </div>
+        <div class="bg-coal p-4 sm:p-5">
+          <div class="display text-[29px] text-kyn-hot">No</div>
+          <div class="font-display text-[11px] font-bold uppercase tracking-[2px] text-bone">Setup Fees</div>
+          <p class="mt-1.5 hidden text-[12.5px] leading-relaxed text-bone/75 sm:block">Artwork support is part of the order.</p>
+        </div>
+        <div class="bg-coal p-4 sm:p-5">
+          <div class="display text-[29px] text-kyn-hot">1-Day</div>
+          <div class="font-display text-[11px] font-bold uppercase tracking-[2px] text-bone">Quote Reply</div>
+          <p class="mt-1.5 hidden text-[12.5px] leading-relaxed text-bone/75 sm:block">Exact numbers after you send the list.</p>
+        </div>
+        <div class="bg-coal p-4 sm:p-5">
+          <div class="display text-[29px] text-kyn-hot">Free</div>
+          <div class="font-display text-[11px] font-bold uppercase tracking-[2px] text-bone">Design Proof</div>
+          <p class="mt-1.5 hidden text-[12.5px] leading-relaxed text-bone/75 sm:block">Approve the look before production.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-14 lg:py-20">
+    <div class="mx-auto max-w-[1200px] px-6 lg:px-10 ">
+      <div class="grid gap-12 lg:grid-cols-[1fr_360px]">
+        <div>
+          <p class="-mt-2 mb-8 max-w-[620px] text-[14.5px] leading-relaxed text-bone/85">
+            Pick a sport, price the pieces your roster actually needs, and send the list when it is close. We turn the starting estimate into an exact, itemized quote within one business day.
+          </p>
+
+          {% if initial_starting %}
+          <div id="starting-point-card" class="reveal mb-8 border-l-2 border-kyn bg-carbon px-6 py-5">
+            <div id="starting-kicker" class="font-display text-[11px] font-bold uppercase tracking-[2.5px] text-kyn-hot">{{ initial_sport }} Starting Point</div>
+            <div class="mt-2 flex flex-wrap items-end justify-between gap-5">
+              <div>
+                <div id="starting-label" class="display text-[26px] text-bone">{{ initial_starting.label }}</div>
+                <p id="starting-sub" class="mt-2 max-w-[520px] text-[13.5px] leading-relaxed text-bone/85">
+                  A 10-piece starter order begins around ${{ initial_starting.from * 10 }}. Add-ons, decoration method, and larger roster pricing are confirmed in your exact quote.
+                </p>
+              </div>
+              <div class="shrink-0 text-left sm:text-right">
+                <div class="font-display text-[11px] font-bold uppercase tracking-[2px] text-bone/70">from</div>
+                <div id="starting-price" class="font-display text-[42px] font-bold uppercase leading-none text-kyn-hot">${{ initial_starting.from }}</div>
+                <div class="font-display text-[11px] font-bold uppercase tracking-[2px] text-bone/70">each</div>
+              </div>
+            </div>
+          </div>
+          {% endif %}
+
+          <div class="mb-5">
+            <label class="sr-only" for="price-filter">Find an item</label>
+            <input id="price-filter" type="search" placeholder='Find an item fast — try "hoodie", "bag", or "football"' class="field-input max-w-[440px]" value="" />
+          </div>
+
+          <div id="sport-tabs" class="mb-10 flex flex-wrap gap-2">
+            {% for sport in pricing_payload.sports %}
+            <button
+              type="button"
+              data-sport="{{ sport }}"
+              aria-pressed="{{ 'true' if sport == initial_sport else 'false' }}"
+              class="cursor-pointer border px-5 py-3 font-display text-[13px] font-bold uppercase tracking-[2px] transition-all duration-200 {% if sport == initial_sport %}border-kyn bg-kyn text-white{% else %}border-line text-bone hover:border-kyn/60 hover:text-bone{% endif %}"
+            >{{ sport }}</button>
+            {% endfor %}
+          </div>
+
+          <div id="pricing-groups-container">
+            {% for grp in initial_groups %}
+            <div id="price-{{ grp.label|replace(' ', '')|replace('&', '')|replace(',', '') }}" class="mb-10 scroll-mt-28">
+              <div class="mb-3 font-display text-[24px] font-bold uppercase leading-none text-kyn-hot">{{ grp.label }}</div>
+              <div class="border border-line">
+                {% for item in grp['items'] %}
+                <div class="px-6 py-4 {% if not loop.first %}border-t border-line{% endif %}">
+                  <div class="flex flex-wrap items-center justify-between gap-x-6 gap-y-2">
+                    <span class="font-display text-[15px] font-bold uppercase tracking-[1.5px] text-bone">
+                      <span class="[text-wrap:balance]">{{ item.label }}</span>{% if item.deal %}<span class="ml-3 inline-block whitespace-nowrap bg-kyn px-2 py-[3px] font-display text-[11px] font-bold uppercase tracking-[1.5px] text-white">{{ item.deal }}</span>{% endif %}
+                    </span>
+                    <span class="flex w-full items-center justify-between sm:w-auto sm:shrink-0 sm:justify-start">
+                      {% if item.from is not none %}
+                      <span class="whitespace-nowrap">
+                        <span class="font-display text-[11px] font-bold uppercase tracking-[2px] text-bone/85">from </span>
+                        <span class="font-display text-[26px] font-bold uppercase leading-none text-kyn-hot">${{ item.from }}</span>
+                      </span>
+                      <span class="sm:ml-5 sm:border-l sm:border-line sm:pl-5">
+                        <span class="flex items-center gap-1.5">
+                          <button type="button" data-action="dec" data-key="{{ item.key }}" aria-label="Fewer {{ item.label }}" class="flex h-8 w-8 shrink-0 cursor-pointer items-center justify-center border border-line text-[16px] font-bold text-bone transition-colors hover:border-kyn/60 hover:text-bone">−</button>
+                          <input inputMode="numeric" data-key="{{ item.key }}" aria-label="Quantity of {{ item.label }}" placeholder="0" class="h-8 w-11 border border-line bg-transparent text-center text-[14px] tabular-nums text-bone outline-none focus:border-kyn" value="" />
+                          <button type="button" data-action="inc" data-key="{{ item.key }}" aria-label="More {{ item.label }}" class="flex h-8 w-8 shrink-0 cursor-pointer items-center justify-center border border-line text-[16px] font-bold text-bone transition-colors hover:border-kyn/60 hover:text-bone">+</button>
+                        </span>
+                      </span>
+                      {% else %}
+                      <span class="font-display text-[12px] font-bold uppercase tracking-[1.5px] text-bone/85">Custom quote</span>
+                      {% endif %}
+                    </span>
+                  </div>
+                  {% if item.note %}
+                  <p class="mt-1 max-w-[440px] text-[13px] leading-relaxed text-bone/85">{{ item.note }}</p>
+                  {% endif %}
+                </div>
+                {% endfor %}
+              </div>
+            </div>
+            {% endfor %}
+          </div>
+
+          <p class="mt-4 text-[13px] leading-relaxed text-bone/85">
+            Uniform prices are per full set where a set is listed; all other prices are per piece. Starting prices assume team quantities with a 10-piece minimum. Exact pricing depends on decoration method, add-ons, and roster size — your quote spells it out within one business day. Don't see your sport or item? We build for any sport on request — hockey, rugby, cheer, whatever your program needs. Just ask in your quote.
+          </p>
+        </div>
+
+        <div class="lg:sticky lg:top-24 lg:self-start">
+          <div id="estimate-summary-d" class="scroll-mt-24 border border-kyn/50 bg-carbon p-8 mb-6 hidden lg:block">
+            <div class="display mb-3 text-[22px] text-bone">Team Budget Builder</div>
+            <p class="text-[14px] leading-relaxed text-bone/85">
+              Build a quick starting total before you take the order to a coach, booster board, or parent group. Exact pricing comes back itemized within one business day.
+            </p>
+            <div class="mt-5 border-t border-line pt-4 font-display text-[11px] font-bold uppercase tracking-[2px] text-bone/75">
+              No payment · No commitment · 10-piece minimum
+            </div>
+          </div>
+
+          <div class="border border-line bg-carbon p-8">
+            <div class="display mb-5 text-[22px] text-bone">What The Quote Includes</div>
+            <ul class="space-y-3">
+              <li class="flex items-start gap-3 text-[14.5px] leading-relaxed text-bone"><span aria-hidden="true" class="mt-[7px] h-[6px] w-[6px] shrink-0 bg-kyn"></span>Fully custom design in your colors</li>
+              <li class="flex items-start gap-3 text-[14.5px] leading-relaxed text-bone"><span aria-hidden="true" class="mt-[7px] h-[6px] w-[6px] shrink-0 bg-kyn"></span>Team name and logo on every piece</li>
+              <li class="flex items-start gap-3 text-[14.5px] leading-relaxed text-bone"><span aria-hidden="true" class="mt-[7px] h-[6px] w-[6px] shrink-0 bg-kyn"></span>Player names and numbers on uniforms and player gear</li>
+              <li class="flex items-start gap-3 text-[14.5px] leading-relaxed text-bone"><span aria-hidden="true" class="mt-[7px] h-[6px] w-[6px] shrink-0 bg-kyn"></span>Free design proof with unlimited revisions</li>
+              <li class="flex items-start gap-3 text-[14.5px] leading-relaxed text-bone"><span aria-hidden="true" class="mt-[7px] h-[6px] w-[6px] shrink-0 bg-kyn"></span>One dedicated rep, start to finish</li>
+            </ul>
+            <a class="mt-6 block text-center font-display text-[12px] font-bold uppercase tracking-[2px] text-bone underline-offset-4 transition-colors hover:text-bone hover:underline" href="/sizing">Need sizes? See the sizing guide</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="border-t border-line py-20 lg:py-28">
+    <div class="mx-auto max-w-[1200px] px-6 lg:px-10 ">
+      <div class="reveal mb-12">
+        <span class="tag-label mb-4 block ">The Fine Print, In Plain English</span>
+        <h2 class="display text-[clamp(38px,6vw,72px)] !text-[clamp(30px,4.5vw,52px)]">
+          <span class="mask-line"><span style="transition-delay:0s;animation-delay:0s">What Changes</span></span>
+          <span class="mask-line"><span style="transition-delay:0.12s;animation-delay:0.12s">The Number</span></span>
+        </h2>
+      </div>
+      <div class="grid gap-x-14 gap-y-12 md:grid-cols-3">
+        <div class="reveal d1 ">
+          <h3 class="mb-3 border-l-2 border-kyn pl-4 font-display text-[17px] font-bold uppercase tracking-[1.5px] text-bone">Decoration method</h3>
+          <p class="text-[15px] leading-[1.85] text-bone">
+            Sublimated uniforms can take bold designs without design-complexity fees. Embroidery, screen print, and DTF print vary by piece, and your quote shows exactly what is used where.
+          </p>
+        </div>
+        <div class="reveal d2 ">
+          <h3 class="mb-3 border-l-2 border-kyn pl-4 font-display text-[17px] font-bold uppercase tracking-[1.5px] text-bone">Add-ons</h3>
+          <p class="text-[15px] leading-[1.85] text-bone">
+            Football pads, extra placements, premium decoration, and specialty items can raise the total. Add-ons are itemized plainly, so the approval conversation is not a guessing game.
+          </p>
+        </div>
+        <div class="reveal d3 ">
+          <h3 class="mb-3 border-l-2 border-kyn pl-4 font-display text-[17px] font-bold uppercase tracking-[1.5px] text-bone">Order size</h3>
+          <p class="text-[15px] leading-[1.85] text-bone">
+            Ten pieces gets the order started. Larger rosters, multi-team orders, and booster packages can change per-piece pricing, so we quote the whole program instead of one lonely item.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="border-t border-line py-14 lg:py-20">
+    <div class="mx-auto max-w-[1200px] px-6 lg:px-10 ">
+      <div class="reveal flex flex-col gap-5 border border-line border-l-2 border-l-kyn bg-carbon px-6 py-6 sm:flex-row sm:items-center sm:justify-between sm:px-8 ">
+        <div>
+          <div class="font-display text-[12px] font-bold uppercase tracking-[3px] text-kyn-hot">Team Stores</div>
+          <div class="display mt-1.5 text-[24px]">Add a team store for fan gear and spirit wear.</div>
+          <p class="mt-2 max-w-xl text-[14.5px] leading-relaxed text-bone/90">
+            We build your team its own online store. Parents order and pay directly, and everything arrives in one box for handout.
+          </p>
+        </div>
+        <a class="btn btn-outline shrink-0 self-start sm:self-center" href="/team-stores">How Team Stores Work</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="border-t border-line py-20 lg:py-28">
+    <div class="mx-auto max-w-[1200px] px-6 lg:px-10 ">
+      <div class="reveal mb-10">
+        <span class="tag-label mb-4 block ">Straight Answers</span>
+        <h2 class="display text-[clamp(38px,6vw,72px)] !text-[clamp(30px,4.5vw,52px)]">
+          <span class="mask-line"><span style="transition-delay:0s;animation-delay:0s">Pricing FAQ</span></span>
+        </h2>
+      </div>
+      <div class="max-w-[820px] border-t border-line">
+        <div class="border-b border-line">
+          <button type="button" class="faq-accordion-btn flex w-full cursor-pointer items-center justify-between gap-4 py-5 text-left font-display text-[17px] font-bold uppercase tracking-[1px] text-bone transition-colors hover:text-bone" aria-expanded="false">
+            Are player names and numbers really included?
+            <svg viewBox="0 0 44 44" width="14" height="14" fill="none" stroke="currentColor" stroke-width="4" class="shrink-0 text-kyn transition-transform duration-250 " aria-hidden="true"><path d="M11 17l11 11 11-11" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+          </button>
+          <div class="grid transition-[grid-template-rows] duration-250 ease-out motion-reduce:transition-none" style="grid-template-rows:0fr">
+            <div class="overflow-hidden">
+              <p class="pb-5 text-[14.5px] leading-[1.75] text-bone">
+                Yes. On uniforms and player gear, names, numbers, team name, and logo are part of the base price — not add-ons. Fan wear like replica jerseys, tees, and hats carries your team branding without individual player names.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="border-b border-line">
+          <button type="button" class="faq-accordion-btn flex w-full cursor-pointer items-center justify-between gap-4 py-5 text-left font-display text-[17px] font-bold uppercase tracking-[1px] text-bone transition-colors hover:text-bone" aria-expanded="false">
+            What makes the price go up?
+            <svg viewBox="0 0 44 44" width="14" height="14" fill="none" stroke="currentColor" stroke-width="4" class="shrink-0 text-kyn transition-transform duration-250 " aria-hidden="true"><path d="M11 17l11 11 11-11" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+          </button>
+          <div class="grid transition-[grid-template-rows] duration-250 ease-out motion-reduce:transition-none" style="grid-template-rows:0fr">
+            <div class="overflow-hidden">
+              <p class="pb-5 text-[14.5px] leading-[1.75] text-bone">
+                Game uniforms are sublimated, so design complexity is free — a wild design costs the same as a plain one. On other pieces, the decoration method — embroidery, screen print, or DTF print — moves the per-piece price. Add-ons like integrated pads for football uniforms cost extra. Your quote breaks it all down line by line.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="border-b border-line">
+          <button type="button" class="faq-accordion-btn flex w-full cursor-pointer items-center justify-between gap-4 py-5 text-left font-display text-[17px] font-bold uppercase tracking-[1px] text-bone transition-colors hover:text-bone" aria-expanded="false">
+            Are there design or artwork fees?
+            <svg viewBox="0 0 44 44" width="14" height="14" fill="none" stroke="currentColor" stroke-width="4" class="shrink-0 text-kyn transition-transform duration-250 " aria-hidden="true"><path d="M11 17l11 11 11-11" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+          </button>
+          <div class="grid transition-[grid-template-rows] duration-250 ease-out motion-reduce:transition-none" style="grid-template-rows:0fr">
+            <div class="overflow-hidden">
+              <p class="pb-5 text-[14.5px] leading-[1.75] text-bone">
+                No. The design proof is free, revisions are unlimited, and there are no setup or artwork charges. You pay for gear, not paperwork.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="border-b border-line">
+          <button type="button" class="faq-accordion-btn flex w-full cursor-pointer items-center justify-between gap-4 py-5 text-left font-display text-[17px] font-bold uppercase tracking-[1px] text-bone transition-colors hover:text-bone" aria-expanded="false">
+            Why "starting at" instead of exact prices?
+            <svg viewBox="0 0 44 44" width="14" height="14" fill="none" stroke="currentColor" stroke-width="4" class="shrink-0 text-kyn transition-transform duration-250 " aria-hidden="true"><path d="M11 17l11 11 11-11" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+          </button>
+          <div class="grid transition-[grid-template-rows] duration-250 ease-out motion-reduce:transition-none" style="grid-template-rows:0fr">
+            <div class="overflow-hidden">
+              <p class="pb-5 text-[14.5px] leading-[1.75] text-bone">
+                Because every order is built from scratch — piece mix, decoration method, and add-ons all vary by team. The starting price is a real number for a fully personalized standard piece, and your exact quote arrives within one business day.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="border-b border-line">
+          <button type="button" class="faq-accordion-btn flex w-full cursor-pointer items-center justify-between gap-4 py-5 text-left font-display text-[17px] font-bold uppercase tracking-[1px] text-bone transition-colors hover:text-bone" aria-expanded="false">
+            Is there a price break for bigger orders?
+            <svg viewBox="0 0 44 44" width="14" height="14" fill="none" stroke="currentColor" stroke-width="4" class="shrink-0 text-kyn transition-transform duration-250 " aria-hidden="true"><path d="M11 17l11 11 11-11" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+          </button>
+          <div class="grid transition-[grid-template-rows] duration-250 ease-out motion-reduce:transition-none" style="grid-template-rows:0fr">
+            <div class="overflow-hidden">
+              <p class="pb-5 text-[14.5px] leading-[1.75] text-bone">
+                Larger orders can bring the per-piece price down. Tell us your roster size in the quote form and we’ll price it accordingly.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="relative overflow-hidden border-t border-line bg-coal py-24 text-center lg:py-32">
+    <div aria-hidden="true" class="display pointer-events-none absolute inset-0 flex select-none items-center justify-center leading-none text-white/[0.02] will-change-transform" style="font-size:21vw">TEXLEATH</div>
+    <div class="mx-auto max-w-[1200px] px-6 lg:px-10 relative">
+      <div class="reveal ">
+        <div class="display text-[clamp(44px,8vw,96px)]">Know Your Number<br><em class="not-italic text-kyn">In One Business Day.</em></div>
+      </div>
+      <div class="reveal d1 ">
+        <p class="mx-auto mt-5 max-w-lg text-[15px] leading-relaxed text-bone">
+          Send your sport, roster size, and wishlist — get an itemized quote with a free design proof. No setup fees, no payment, no commitment.
+        </p>
+      </div>
+      <div class="reveal d2 mt-9 flex flex-wrap justify-center gap-4">
+        <a class="btn btn-primary !px-11 !py-4 !text-[14px]" href="/quote">Get My Free Quote</a>
+      </div>
+    </div>
+  </section>
+
+  <button id="mobile-estimate-bar" type="button" aria-expanded="false" aria-controls="estimate-sheet" class="fixed inset-x-0 bottom-0 z-[190] hidden cursor-pointer items-center justify-between gap-3 border-t border-kyn/50 bg-coal/95 px-5 py-3 text-left backdrop-blur-xl lg:hidden">
+    <div class="min-w-0">
+      <div id="mobile-bar-title" class="truncate font-display text-[13px] font-bold uppercase tracking-[1.5px] text-bone"></div>
+      <div id="mobile-bar-min" class="hidden text-[11px] text-kyn-hot"></div>
+    </div>
+    <span id="mobile-bar-action" class="btn btn-primary shrink-0 !px-5 !py-2.5">Review &amp; Send ↑</span>
+  </button>
+
+  <div id="mobile-sheet-backdrop" class="fixed inset-0 z-[194] hidden bg-black/60 lg:hidden" aria-hidden="true"></div>
+  <div id="estimate-sheet" role="dialog" aria-modal="true" aria-label="Your estimate" class="fade-up fixed inset-x-0 bottom-0 z-[195] hidden max-h-[82dvh] overflow-y-auto lg:hidden">
+    <button id="mobile-sheet-close" type="button" class="flex w-full cursor-pointer items-center justify-center gap-2 border border-b-0 border-kyn/50 bg-coal py-2.5 font-display text-[11px] font-bold uppercase tracking-[2.5px] text-bone">
+      Close
+      <svg viewBox="0 0 44 44" width="12" height="12" fill="none" stroke="currentColor" stroke-width="4" class="text-kyn" aria-hidden="true"><path d="M11 17l11 11 11-11" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+    </button>
+    <div id="estimate-summary-s" class="scroll-mt-24 border border-kyn/50 bg-carbon p-8"></div>
+  </div>
+
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Are player names and numbers really included?","acceptedAnswer":{"@type":"Answer","text":"Yes. On uniforms and player gear, names, numbers, team name, and logo are part of the base price — not add-ons. Fan wear like replica jerseys, tees, and hats carries your team branding without individual player names."}},{"@type":"Question","name":"What makes the price go up?","acceptedAnswer":{"@type":"Answer","text":"Game uniforms are sublimated, so design complexity is free — a wild design costs the same as a plain one. On other pieces, the decoration method — embroidery, screen print, or DTF print — moves the per-piece price. Add-ons like integrated pads for football uniforms cost extra. Your quote breaks it all down line by line."}},{"@type":"Question","name":"Are there design or artwork fees?","acceptedAnswer":{"@type":"Answer","text":"No. The design proof is free, revisions are unlimited, and there are no setup or artwork charges. You pay for gear, not paperwork."}},{"@type":"Question","name":"Why \"starting at\" instead of exact prices?","acceptedAnswer":{"@type":"Answer","text":"Because every order is built from scratch — piece mix, decoration method, and add-ons all vary by team. The starting price is a real number for a fully personalized standard piece, and your exact quote arrives within one business day."}},{"@type":"Question","name":"Is there a price break for bigger orders?","acceptedAnswer":{"@type":"Answer","text":"Larger orders can bring the per-piece price down. Tell us your roster size in the quote form and we’ll price it accordingly."}}]}</script>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script id="pricing-data-json" type="application/json">{{ pricing_payload | tojson }}</script>
+<script>window.__INITIAL_SPORT__ = {{ initial_sport | tojson }};</script>
+<script src="{{ url_for('static', filename='pricing.js') }}"></script>
+{% endblock %}

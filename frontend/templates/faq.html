@@ -1,0 +1,64 @@
+{% extends 'base.html' %}
+
+{% block title %}FAQ | Texleath Industries{% endblock %}
+
+{% block content %}
+<section class="page-hero page-hero-small">
+  <div class="container narrow">
+    <div class="section-kicker"><span></span>FAQ</div>
+    <h1>Frequently asked questions.</h1>
+    <p class="page-lede">Answers about products, add-ons, quotes, and material planning.</p>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="container">
+    <div class="faq-list">
+      <details open>
+        <summary>Are names, numbers, and logo details included?</summary>
+        <p>Yes. Standard team marks and personalization details can be included with the base program planning process.</p>
+      </details>
+      <details>
+        <summary>Are there design or artwork fees?</summary>
+        <p>No. Proofing, design support, and production coordination are included with your order planning.</p>
+      </details>
+      <details>
+        <summary>Why do prices start with a range?</summary>
+        <p>Prices depend on material type, finishing, quantity, packaging, and add-ons. Starting ranges help you understand the category before you request a full quote.</p>
+      </details>
+      <details>
+        <summary>Is there a large-order price break?</summary>
+        <p>Yes. Larger quantities and multi-product program orders often improve the per-piece cost.</p>
+      </details>
+      <details>
+        <summary>How long does a quote take?</summary>
+        <p>Most requests receive an itemized quote within one business day.</p>
+      </details>
+      <details>
+        <summary>Does Texleath support custom sports?</summary>
+        <p>Yes. We support custom materials and production for sports, organizations, teams, clubs, and retail collections.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="quote-section">
+  <div class="container quote-grid">
+    <div class="quote-copy">
+      <div class="section-kicker dark"><span></span>Need More Info?</div>
+      <h2>Ask about your material or product line.</h2>
+      <p>A team advisor can help shape your program and identify the best product category and quote path.</p>
+      <a class="btn btn-dark" href="/quote">Request a Quote</a>
+    </div>
+    <div class="quote-form-card">
+      <div class="form-head"><span>Send a Question</span></div>
+      <form class="quote-form" method="post" action="/faq">
+        <div class="form-row"><label for="faq_name">Name</label><input type="text" id="faq_name" name="faq_name" placeholder="Your name" required /></div>
+        <div class="form-row"><label for="faq_email">Email</label><input type="email" id="faq_email" name="faq_email" placeholder="name@email.com" required /></div>
+        <div class="form-row"><label for="faq_message">Question</label><textarea id="faq_message" name="faq_message" rows="5" placeholder="Your question"></textarea></div>
+        <button class="btn btn-submit" type="submit">Send Message</button>
+      </form>
+    </div>
+  </div>
+</section>
+{% endblock %}

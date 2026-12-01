@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+
+{% block title %}Rugby | Texleath Industries{% endblock %}
+
+{% block content %}
+<section class="page-hero page-hero-small">
+  <div class="container narrow">
+    <div class="section-kicker"><span></span>Sports Program</div>
+    <h1>Rugby Uniforms</h1>
+    <p class="page-lede">Durable match jerseys, shorts, training kits, and warm-up apparel.</p>
+  </div>
+</section>
+<section class="plain-section">
+  <div class="container sport-layout">
+    <div class="sport-copy">
+      <span class="section-kicker dark"><span></span>Rugby</span>
+      <h2>Durable match uniforms made for rugby.</h2>
+      <p>Choose a sublimated or classic collared jersey-and-short set, then add your team colors, name, number, and crest.</p>
+      <ul class="list-check">
+        <li>Match jerseys and shorts</li>
+        <li>Training and warm-up sets</li>
+        <li>Custom names, numbers, and crests</li>
+      </ul>
+      <a class="btn btn-dark" href="/quote">Request Pricing</a>
+    </div>
+    <div class="sport-image"><span class="sport-image-frame rugby-frame"></span></div>
+  </div>
+</section>
+{% include 'product_listing.html' %}
+{% endblock %}

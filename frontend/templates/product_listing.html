@@ -1,0 +1,28 @@
+<section class="product-listing-section">
+  <div class="container">
+    <div class="section-heading centered">
+      <div class="section-kicker dark"><span></span>Uniform Collection</div>
+      <h2>Made for your team</h2>
+      <p class="product-listing-note">Choose a style, then add your team colors, custom name, number, and logo.</p>
+    </div>
+    <div class="product-listing-grid">
+      {% for product in products %}
+      <article class="product-listing-card">
+        <div class="product-listing-image">
+          <img
+            src="{{ url_for('static', filename='products/uniforms/' ~ product.image ~ '.svg') }}"
+            alt="Original sportswear mockup — {{ product.title }}, shown front and back with matching pieces"
+            loading="lazy"
+            width="640"
+            height="740"
+          />
+        </div>
+        <div class="product-listing-copy">
+          <h3>{{ product.title }}</h3>
+          <p>{{ product.desc }}</p>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>

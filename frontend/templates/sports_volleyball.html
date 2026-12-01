@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+
+{% block title %}Volleyball | Texleath Industries{% endblock %}
+
+{% block content %}
+<section class="page-hero page-hero-small">
+  <div class="container narrow">
+    <div class="section-kicker"><span></span>Sports Program</div>
+    <h1>Volleyball Uniforms</h1>
+    <p class="page-lede">Custom court jerseys, libero styles, practice kits, and warm-up sets.</p>
+  </div>
+</section>
+<section class="plain-section">
+  <div class="container sport-layout">
+    <div class="sport-copy">
+      <span class="section-kicker dark"><span></span>Volleyball</span>
+      <h2>Team-ready uniforms for every rotation.</h2>
+      <p>Build a coordinated court look with sublimated or classic jerseys, matching shorts, and custom player details.</p>
+      <ul class="list-check">
+        <li>Game-day jersey and short sets</li>
+        <li>Contrasting libero and practice styles</li>
+        <li>Custom names, numbers, and team logos</li>
+      </ul>
+      <a class="btn btn-dark" href="/quote">Request Pricing</a>
+    </div>
+    <div class="sport-image"><span class="sport-image-frame volleyball-frame"></span></div>
+  </div>
+</section>
+{% include 'product_listing.html' %}
+{% endblock %}

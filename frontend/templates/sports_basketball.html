@@ -1,0 +1,43 @@
+{% extends 'base.html' %}
+
+{% block title %}Basketball | Texleath Industries{% endblock %}
+
+{% block content %}
+<section class="page-hero page-hero-small">
+  <div class="container narrow">
+    <div class="section-kicker">
+      <span></span>
+      Sports Program
+    </div>
+    <h1>Basketball Uniforms</h1>
+    <p class="page-lede">
+      Custom jerseys, shorts, practice kits, and warm-ups for every court program.
+    </p>
+  </div>
+</section>
+
+<section class="plain-section">
+  <div class="container sport-layout">
+    <div class="sport-copy">
+      <span class="section-kicker dark"><span></span>Basketball</span>
+      <h2>Custom basketball kits for every court.</h2>
+      <p>
+        Choose reversible or classic jersey-and-short styles, then personalize the colors, team name,
+        player number, and logo.
+      </p>
+      <ul class="list-check">
+        <li>Sublimated and classic uniform sets</li>
+        <li>Reversible and practice kits</li>
+        <li>Coordinated court warm-ups</li>
+        <li>Custom names, numbers, and logo placement</li>
+      </ul>
+      <a class="btn btn-dark" href="/quote">Request Basketball Pricing</a>
+    </div>
+    <div class="sport-image">
+      <span class="sport-image-frame basketball-frame"></span>
+    </div>
+  </div>
+</section>
+
+{% include 'product_listing.html' %}
+{% endblock %}

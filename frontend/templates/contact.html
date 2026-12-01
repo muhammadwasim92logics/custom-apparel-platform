@@ -1,0 +1,58 @@
+{% extends 'base.html' %}
+
+{% block title %}Contact | Texleath Industries{% endblock %}
+
+{% block content %}
+<section class="page-hero page-hero-small">
+  <div class="container narrow">
+    <div class="section-kicker"><span></span>Contact</div>
+    <h1>Talk with a material specialist.</h1>
+    <p class="page-lede">Tell us about your product, material, team, or organization and we will help guide the next step.</p>
+  </div>
+</section>
+
+<section class="plain-section">
+  <div class="container contact-grid">
+    <div class="contact-copy">
+      <span class="section-kicker dark"><span></span>Get In Touch</span>
+      <h2>We respond quickly with next-step guidance.</h2>
+      <p>
+        Whether your need is a custom team program, a leather goods project, or a finished collection,
+        our team can help create a material path and request quote process.
+      </p>
+      <div class="contact-list">
+        <div>
+          <span class="contact-label">Email</span>
+          <a href="mailto:Texleathindustries@gmail.com">Texleathindustries@gmail.com</a>
+        </div>
+        <div>
+          <span class="contact-label">WhatsApp</span>
+          <a href="https://wa.me/12123471596" target="_blank" rel="noopener noreferrer">+1 (212) 347-1596</a>
+        </div>
+        <div>
+          <span class="contact-label">WhatsApp</span>
+          <a href="https://wa.me/923168833162" target="_blank" rel="noopener noreferrer">+92 316 8833162</a>
+        </div>
+        <div>
+          <span class="contact-label">Address</span>
+          <span>Defence Road, Nora Bad Muhala, Opposite Baloch Karyana Store, Texleath Industries</span>
+        </div>
+        <div>
+          <span class="contact-label">Hours</span>
+          <span>Mon–Fri · 1-day reply</span>
+        </div>
+      </div>
+    </div>
+    <div class="quote-form-card">
+      <div class="form-head"><span>Send a Request</span></div>
+      <form class="quote-form" method="post" action="/contact">
+        <div class="form-row"><label for="contact_name">Name</label><input type="text" id="contact_name" name="contact_name" placeholder="Your name" required /></div>
+        <div class="form-row"><label for="contact_email">Email</label><input type="email" id="contact_email" name="contact_email" placeholder="name@email.com" required /></div>
+        <div class="form-row"><label for="contact_program">Program</label><select id="contact_program" name="contact_program"><option>Textile</option><option>Leather Goods</option><option>Finished Goods</option></select></div>
+        <div class="form-row"><label for="contact_message">Message</label><textarea id="contact_message" name="contact_message" rows="5" placeholder="Tell us what you need"></textarea></div>
+        <button class="btn btn-submit" type="submit">Submit Request</button>
+      </form>
+    </div>
+  </div>
+</section>
+{% endblock %}

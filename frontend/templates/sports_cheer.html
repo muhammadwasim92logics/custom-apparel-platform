@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+
+{% block title %}Cheer | Texleath Industries{% endblock %}
+
+{% block content %}
+<section class="page-hero page-hero-small">
+  <div class="container narrow">
+    <div class="section-kicker"><span></span>Sports Program</div>
+    <h1>Cheer Uniforms</h1>
+    <p class="page-lede">Custom competition uniforms, practice sets, and coordinated warm-up apparel.</p>
+  </div>
+</section>
+<section class="plain-section">
+  <div class="container sport-layout">
+    <div class="sport-copy">
+      <span class="section-kicker dark"><span></span>Cheer</span>
+      <h2>Performance uniforms made for your squad.</h2>
+      <p>Choose coordinated tops, skirts, or shorts in sublimated or classic styles, with space for your team colors and logo.</p>
+      <ul class="list-check">
+        <li>Competition tops and skirts</li>
+        <li>Practice tops and shorts</li>
+        <li>Custom colors, names, and team marks</li>
+      </ul>
+      <a class="btn btn-dark" href="/quote">Request Pricing</a>
+    </div>
+    <div class="sport-image"><span class="sport-image-frame cheer-frame"></span></div>
+  </div>
+</section>
+{% include 'product_listing.html' %}
+{% endblock %}
